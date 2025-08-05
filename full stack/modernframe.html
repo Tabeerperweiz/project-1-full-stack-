@@ -1,0 +1,191 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Modern Frame - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom right, #ffffff, #e0f7fa);
+      color: #023e58;
+    }
+
+    .fixed-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #008CBA; /* sea blue */
+      color: white;
+      z-index: 1000;
+      padding: 10px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .nav-menu {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .nav-menu li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      text-transform: uppercase;
+      transition: all 0.3s ease;
+    }
+
+    .nav-menu li a:hover {
+      color: #008CBA;
+      background: #ffffff;
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+
+    .hero {
+      padding-top: 140px;
+      text-align: center;
+    }
+
+    .featured {
+      margin: 20px auto;
+      position: relative;
+      display: inline-block;
+    }
+
+    .featured img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .featured img:hover {
+      transform: scale(1.05);
+    }
+
+    .badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: #006994;
+      color: white;
+      padding: 5px 10px;
+      font-size: 0.9em;
+      border-radius: 5px;
+    }
+
+    .highlight {
+      font-size: 1.1em;
+      margin: 20px 0;
+    }
+
+    .video video {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 8px;
+    }
+
+    .video p a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      background: #008CBA;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .video p a:hover {
+      background: #006994;
+    }
+
+    .open-house .blinking {
+      font-weight: bold;
+      font-size: 1.2em;
+      color: #007c91;
+      animation: blink 1.5s infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    footer {
+      background-color: #dff6f9;
+      text-align: center;
+      padding: 20px 10px;
+      margin-top: 50px;
+      border-top: 2px solid #b2ebf2;
+    }
+  </style>
+</head>
+<body>
+  <header class="fixed-header">
+    <div class="container">
+      <h1>The Modern Frame</h1>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>Welcome to The Modern Frame</h2>
+        <p>Explore curated artwork and immerse yourself in upcoming exhibitions.</p>
+
+        <div class="featured">
+          <img src="https://picsum.photos/400/300?random=1" alt="Featured Artwork">
+          <span class="badge">Featured!</span>
+        </div>
+
+        <div class="highlight">
+          <p>Upcoming Exhibition: <strong>Modern Light</strong> - Opens October 1st</p>
+        </div>
+
+        <div class="video">
+          <video controls>
+            <source src="videos/gallery-tour.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p><a href="https://example.com/virtual-tour" target="_blank" rel="noopener">Take a Virtual Tour</a></p>
+        </div>
+
+        <div class="open-house">
+          <p class="blinking">Open House!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 The Modern Frame Gallery | <a href="mailto:info@modernframe.com">info@modernframe.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
